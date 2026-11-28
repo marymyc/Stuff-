@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "title": "In 1869 Two Railroad Companies Were Racing",
- "description": "In 1869, two railroad companies were racing across the desert, and the first line to finish would get the whole country's money. A short animated explainer.",
+ "title": "In 1880 Two Railroad Companies Were Racing",
+ "description": "In 1880, two railroad companies were racing across the desert to cross one deep canyon. A short animated explainer.",
  "hashtags": [
   "#shorts",
   "#story",
@@ -11,7 +11,7 @@
  "fps": 30,
  "width": 1080,
  "height": 1920,
- "totalFrames": 1350,
+ "totalFrames": 2128,
  "flashAt": 109,
  "voice": {
   "provider": "chatterbox",
@@ -65,86 +65,86 @@
   {
    "id": 2,
    "a": 109,
-   "b": 217,
+   "b": 183,
    "set": "canyon",
    "zone": 0,
-   "size": "close",
-   "move": "push_in",
+   "size": "wide_aerial",
+   "move": "fly_forward",
+   "light": "day",
+   "chars": [],
+   "props": [],
+   "fx": [],
+   "camStart": [
+    -11.23,
+    16.36,
+    36.303
+   ],
+   "camEnd": [
+    -4.411,
+    4.581,
+    9.259
+   ],
+   "lookAt": [
+    0.0,
+    1.36,
+    0.0
+   ],
+   "fov": 52,
+   "landFrames": [
+    174,
+    183
+   ],
+   "punchWords": [
+    "canyon"
+   ]
+  },
+  {
+   "id": 3,
+   "a": 183,
+   "b": 314,
+   "set": "canyon",
+   "zone": 0,
+   "size": "wide",
+   "move": "pull_back",
    "light": "day",
    "chars": [
     {
      "outfit": "hero",
-     "expr": "neutral",
-     "x": -0.3
+     "expr": "grin",
+     "x": -1.6,
+     "scale": 1.8
     }
    ],
    "props": [],
    "fx": [],
    "camStart": [
-    -0.371,
-    1.46,
-    3.078
+    2.66,
+    1.932,
+    8.598
    ],
    "camEnd": [
-    -0.208,
-    1.46,
-    1.726
+    4.114,
+    3.036,
+    13.3
    ],
    "lookAt": [
     0.0,
-    1.81,
+    1.66,
     0
    ],
-   "fov": 34,
+   "fov": 46,
    "landFrames": [
-    208,
-    217
+    305,
+    314
    ],
    "punchWords": [
-    "get"
-   ]
-  },
-  {
-   "id": 3,
-   "a": 217,
-   "b": 268,
-   "set": "canyon",
-   "zone": 0,
-   "size": "macro",
-   "move": "slide",
-   "light": "day",
-   "chars": [],
-   "props": [],
-   "fx": [],
-   "focus": "moneybag",
-   "camStart": [
-    -1.26,
-    0.86,
-    1.099
-   ],
-   "camEnd": [
-    1.925,
-    0.86,
-    1.05
-   ],
-   "lookAt": [
-    -1.6,
-    0.58,
-    0
-   ],
-   "fov": 30,
-   "landFrames": [
-    259,
-    268
-   ],
-   "punchWords": [
-    "money"
+    "business"
    ]
   },
   {
    "id": 4,
-   "a": 268,
-   "b": 400,
+   "a": 314,
+   "b": 388,
    "set": "canyon",
    "zone": 0,
    "size": "medium_low",
@@ -153,7 +153,86 @@
    "chars": [
     {
      "outfit": "hero",
-     "expr": "stern",
+     "expr": "neutral",
+     "x": -0.5
+    }
+   ],
+   "props": [],
+   "fx": [],
+   "camStart": [
+    -1.537,
+    1.16,
+    4.968
+   ],
+   "camEnd": [
+    -0.79,
+    0.81,
+    2.555
+   ],
+   "lookAt": [
+    0.0,
+    1.71,
+    0
+   ],
+   "fov": 42,
+   "landFrames": [
+    379,
+    388
+   ],
+   "punchWords": [
+    "strange"
+   ]
+  },
+  {
+   "id": 5,
+   "a": 388,
+   "b": 474,
+   "set": "canyon",
+   "zone": 0,
+   "size": "macro",
+   "move": "slide",
+   "light": "day",
+   "chars": [],
+   "props": [],
+   "fx": [],
+   "focus": "railgap",
+   "camStart": [
+    -1.26,
+    0.86,
+    1.099
+   ],
+   "camEnd": [
+    1.914,
+    0.86,
+    1.016
+   ],
+   "lookAt": [
+    -1.6,
+    0.58,
+    0
+   ],
+   "fov": 30,
+   "landFrames": [
+    465,
+    474
+   ],
+   "punchWords": [
+    "gap"
+   ]
+  },
+  {
+   "id": 6,
+   "a": 474,
+   "b": 583,
+   "set": "canyon",
+   "zone": 0,
+   "size": "medium_low",
+   "move": "push_in_low",
+   "light": "day",
+   "chars": [
+    {
+     "outfit": "hero",
+     "expr": "neutral",
      "x": -0.5
     },
     {
@@ -170,9 +249,9 @@
     4.968
    ],
    "camEnd": [
-    -0.746,
+    -0.764,
     0.81,
-    2.413
+    2.469
    ],
    "lookAt": [
     0.0,
@@ -181,95 +260,17 @@
    ],
    "fov": 42,
    "landFrames": [
-    391,
-    400
-   ],
-   "punchWords": [
-    "down"
-   ]
-  },
-  {
-   "id": 5,
-   "a": 400,
-   "b": 509,
-   "set": "canyon",
-   "zone": 0,
-   "size": "medium",
-   "move": "orbit_slow",
-   "light": "day",
-   "chars": [
-    {
-     "outfit": "hero",
-     "expr": "neutral",
-     "x": -0.8
-    }
-   ],
-   "props": [],
-   "fx": [],
-   "camStart": [
-    -0.619,
-    1.51,
-    6.169
-   ],
-   "camEnd": [
-    3.61,
-    1.51,
-    4.285
-   ],
-   "lookAt": [
-    0.0,
-    1.51,
-    0
-   ],
-   "fov": 40,
-   "landFrames": [
-    500,
-    509
-   ],
-   "punchWords": [
-    "saw"
-   ]
-  },
-  {
-   "id": 6,
-   "a": 509,
-   "b": 583,
-   "set": "canyon",
-   "zone": 0,
-   "size": "macro",
-   "move": "slide",
-   "light": "day",
-   "chars": [],
-   "props": [],
-   "fx": [],
-   "camStart": [
-    -2.132,
-    1.16,
-    1.72
-   ],
-   "camEnd": [
-    1.103,
-    1.16,
-    1.608
-   ],
-   "lookAt": [
-    -1.6,
-    1.26,
-    0
-   ],
-   "fov": 30,
-   "landFrames": [
     574,
     583
    ],
    "punchWords": [
-    "gap"
+    "it"
    ]
   },
   {
    "id": 7,
    "a": 583,
-   "b": 645,
+   "b": 668,
    "set": "canyon",
    "zone": 0,
    "size": "close",
@@ -278,8 +279,14 @@
    "chars": [
     {
      "outfit": "hero",
-     "expr": "smug",
+     "expr": "neutral",
      "x": -0.3
+    },
+    {
+     "outfit": "tycoon",
+     "expr": "stern",
+     "x": 0.3,
+     "action": "point"
     }
    ],
    "props": [],
@@ -290,9 +297,9 @@
     3.078
    ],
    "camEnd": [
-    0.218,
+    0.213,
     1.46,
-    1.805
+    1.766
    ],
    "lookAt": [
     0.0,
@@ -301,17 +308,182 @@
    ],
    "fov": 34,
    "landFrames": [
-    636,
-    645
+    659,
+    668
    ],
    "punchWords": [
-    "wide"
+    "workers"
    ]
   },
   {
    "id": 8,
-   "a": 645,
-   "b": 687,
+   "a": 668,
+   "b": 777,
+   "set": "canyon",
+   "zone": 0,
+   "size": "wide",
+   "move": "pull_back",
+   "light": "day",
+   "chars": [
+    {
+     "outfit": "hero",
+     "expr": "meme_fume",
+     "x": -1.6,
+     "scale": 1.8
+    },
+    {
+     "outfit": "tycoon",
+     "expr": "furious",
+     "x": 1.6,
+     "scale": 1.8
+    }
+   ],
+   "props": [],
+   "fx": [],
+   "camStart": [
+    -2.66,
+    1.932,
+    8.598
+   ],
+   "camEnd": [
+    -4.206,
+    3.036,
+    13.598
+   ],
+   "lookAt": [
+    0.0,
+    1.66,
+    0
+   ],
+   "fov": 46,
+   "landFrames": [
+    768,
+    777
+   ],
+   "punchWords": [
+    "waste"
+   ]
+  },
+  {
+   "id": 9,
+   "a": 777,
+   "b": 851,
+   "set": "canyon",
+   "zone": 0,
+   "size": "macro",
+   "move": "slide",
+   "light": "day",
+   "chars": [],
+   "props": [],
+   "fx": [],
+   "focus": "coin",
+   "camStart": [
+    -1.26,
+    0.86,
+    1.099
+   ],
+   "camEnd": [
+    1.918,
+    0.86,
+    1.027
+   ],
+   "lookAt": [
+    -1.6,
+    0.58,
+    0
+   ],
+   "fov": 30,
+   "landFrames": [
+    842,
+    851
+   ],
+   "punchWords": [
+    "coin"
+   ]
+  },
+  {
+   "id": 10,
+   "a": 851,
+   "b": 960,
+   "set": "canyon",
+   "zone": 0,
+   "size": "close",
+   "move": "push_in",
+   "light": "day",
+   "chars": [
+    {
+     "outfit": "hero",
+     "expr": "nervous",
+     "x": -0.3
+    }
+   ],
+   "props": [],
+   "fx": [],
+   "camStart": [
+    -0.371,
+    1.46,
+    3.078
+   ],
+   "camEnd": [
+    -0.208,
+    1.46,
+    1.724
+   ],
+   "lookAt": [
+    0.0,
+    1.81,
+    0
+   ],
+   "fov": 34,
+   "landFrames": [
+    951,
+    960
+   ],
+   "punchWords": [
+    "reason"
+   ]
+  },
+  {
+   "id": 11,
+   "a": 960,
+   "b": 1068,
+   "set": "canyon",
+   "zone": 0,
+   "size": "macro",
+   "move": "slide",
+   "light": "day",
+   "chars": [],
+   "props": [],
+   "fx": [],
+   "focus": "railgap",
+   "camStart": [
+    -1.26,
+    0.86,
+    1.099
+   ],
+   "camEnd": [
+    1.907,
+    0.86,
+    0.994
+   ],
+   "lookAt": [
+    -1.6,
+    0.58,
+    0
+   ],
+   "fov": 30,
+   "landFrames": [
+    1059,
+    1068
+   ],
+   "punchWords": [
+    "closed"
+   ]
+  },
+  {
+   "id": 12,
+   "a": 1068,
+   "b": 1177,
    "set": "canyon",
    "zone": 0,
    "size": "close",
@@ -337,174 +509,6 @@
     3.078
    ],
    "camEnd": [
-    -0.222,
-    1.46,
-    1.839
-   ],
-   "lookAt": [
-    0.0,
-    1.81,
-    0
-   ],
-   "fov": 34,
-   "landFrames": [
-    678,
-    687
-   ],
-   "punchWords": [
-    "laughed"
-   ]
-  },
-  {
-   "id": 9,
-   "a": 687,
-   "b": 807,
-   "set": "canyon",
-   "zone": 0,
-   "size": "close",
-   "move": "push_in",
-   "light": "day",
-   "chars": [
-    {
-     "outfit": "hero",
-     "expr": "grin",
-     "x": -0.3
-    }
-   ],
-   "props": [],
-   "fx": [],
-   "camStart": [
-    0.371,
-    1.46,
-    3.078
-   ],
-   "camEnd": [
-    0.206,
-    1.46,
-    1.706
-   ],
-   "lookAt": [
-    0.0,
-    1.81,
-    0
-   ],
-   "fov": 34,
-   "landFrames": [
-    798,
-    807
-   ],
-   "punchWords": [
-    "matter"
-   ]
-  },
-  {
-   "id": 10,
-   "a": 807,
-   "b": 916,
-   "set": "canyon",
-   "zone": 0,
-   "size": "medium",
-   "move": "orbit_slow",
-   "light": "golden",
-   "chars": [
-    {
-     "outfit": "hero",
-     "expr": "nervous",
-     "x": -0.8
-    }
-   ],
-   "props": [],
-   "fx": [],
-   "camStart": [
-    -3.994,
-    1.51,
-    4.742
-   ],
-   "camEnd": [
-    0.559,
-    1.51,
-    5.575
-   ],
-   "lookAt": [
-    0.0,
-    1.51,
-    0
-   ],
-   "fov": 40,
-   "landFrames": [
-    907,
-    916
-   ],
-   "punchWords": [
-    "steel"
-   ]
-  },
-  {
-   "id": 11,
-   "a": 916,
-   "b": 1013,
-   "set": "canyon",
-   "zone": 0,
-   "size": "medium",
-   "move": "orbit_slow",
-   "light": "golden",
-   "chars": [
-    {
-     "outfit": "hero",
-     "expr": "neutral",
-     "x": -0.8
-    }
-   ],
-   "props": [],
-   "fx": [],
-   "camStart": [
-    -0.619,
-    1.51,
-    6.169
-   ],
-   "camEnd": [
-    3.653,
-    1.51,
-    4.337
-   ],
-   "lookAt": [
-    0.0,
-    1.51,
-    0
-   ],
-   "fov": 40,
-   "landFrames": [
-    1004,
-    1013
-   ],
-   "punchWords": [
-    "neighbor"
-   ]
-  },
-  {
-   "id": 12,
-   "a": 1013,
-   "b": 1122,
-   "set": "canyon",
-   "zone": 0,
-   "size": "close",
-   "move": "push_in",
-   "light": "golden",
-   "chars": [
-    {
-     "outfit": "hero",
-     "expr": "neutral",
-     "x": -0.3
-    }
-   ],
-   "props": [],
-   "fx": [],
-   "camStart": [
-    -0.371,
-    1.46,
-    3.078
-   ],
-   "camEnd": [
     -0.208,
     1.46,
     1.724
@@ -516,27 +520,33 @@
    ],
    "fov": 34,
    "landFrames": [
-    1113,
-    1122
+    1168,
+    1177
    ],
    "punchWords": [
-    "snake"
+    "to"
    ]
   },
   {
    "id": 13,
-   "a": 1122,
-   "b": 1230,
+   "a": 1177,
+   "b": 1228,
    "set": "canyon",
    "zone": 0,
    "size": "wide",
    "move": "pull_back",
-   "light": "golden",
+   "light": "day",
    "chars": [
     {
      "outfit": "hero",
-     "expr": "stern",
+     "expr": "neutral",
      "x": -1.6,
+     "scale": 1.8
+    },
+    {
+     "outfit": "tycoon",
+     "expr": "stern",
+     "x": 1.6,
      "scale": 1.8
     }
    ],
@@ -548,9 +558,9 @@
     8.598
    ],
    "camEnd": [
-    4.21,
+    4.449,
     3.036,
-    13.611
+    14.383
    ],
    "lookAt": [
     0.0,
@@ -559,17 +569,302 @@
    ],
    "fov": 46,
    "landFrames": [
-    1221,
-    1230
+    1219,
+    1228
    ],
    "punchWords": [
-    "made"
+    "glass"
    ]
   },
   {
    "id": 14,
-   "a": 1230,
-   "b": 1293,
+   "a": 1228,
+   "b": 1313,
+   "set": "canyon",
+   "zone": 0,
+   "size": "macro",
+   "move": "slide",
+   "light": "golden",
+   "chars": [],
+   "props": [],
+   "fx": [],
+   "focus": "newspaper",
+   "camStart": [
+    -1.94,
+    0.86,
+    1.099
+   ],
+   "camEnd": [
+    1.286,
+    0.86,
+    1.017
+   ],
+   "lookAt": [
+    -1.6,
+    0.58,
+    0
+   ],
+   "fov": 30,
+   "landFrames": [
+    1304,
+    1313
+   ],
+   "punchWords": [
+    "railroad"
+   ]
+  },
+  {
+   "id": 15,
+   "a": 1313,
+   "b": 1445,
+   "set": "canyon",
+   "zone": 0,
+   "size": "macro",
+   "move": "slide",
+   "light": "golden",
+   "chars": [],
+   "props": [],
+   "fx": [],
+   "focus": "calendar",
+   "camStart": [
+    -1.26,
+    0.86,
+    1.099
+   ],
+   "camEnd": [
+    1.9,
+    0.86,
+    0.97
+   ],
+   "lookAt": [
+    -1.6,
+    0.58,
+    0
+   ],
+   "fov": 30,
+   "landFrames": [
+    1436,
+    1445
+   ],
+   "punchWords": [
+    "degrees"
+   ]
+  },
+  {
+   "id": 16,
+   "a": 1445,
+   "b": 1519,
+   "set": "canyon",
+   "zone": 0,
+   "size": "medium",
+   "move": "orbit_slow",
+   "light": "golden",
+   "chars": [
+    {
+     "outfit": "hero",
+     "expr": "neutral",
+     "x": -0.8
+    }
+   ],
+   "props": [],
+   "fx": [],
+   "camStart": [
+    -3.994,
+    1.51,
+    4.742
+   ],
+   "camEnd": [
+    0.579,
+    1.51,
+    5.769
+   ],
+   "lookAt": [
+    0.0,
+    1.51,
+    0
+   ],
+   "fov": 40,
+   "landFrames": [
+    1510,
+    1519
+   ],
+   "punchWords": [
+    "hot"
+   ]
+  },
+  {
+   "id": 17,
+   "a": 1519,
+   "b": 1651,
+   "set": "canyon",
+   "zone": 0,
+   "size": "close",
+   "move": "push_in",
+   "light": "golden",
+   "chars": [
+    {
+     "outfit": "hero",
+     "expr": "neutral",
+     "x": -0.3
+    }
+   ],
+   "props": [],
+   "fx": [],
+   "camStart": [
+    0.371,
+    1.46,
+    3.078
+   ],
+   "camEnd": [
+    0.203,
+    1.46,
+    1.685
+   ],
+   "lookAt": [
+    0.0,
+    1.81,
+    0
+   ],
+   "fov": 34,
+   "landFrames": [
+    1642,
+    1651
+   ],
+   "punchWords": [
+    "go"
+   ]
+  },
+  {
+   "id": 18,
+   "a": 1651,
+   "b": 1760,
+   "set": "canyon",
+   "zone": 0,
+   "size": "wide",
+   "move": "pull_back",
+   "light": "golden",
+   "chars": [
+    {
+     "outfit": "hero",
+     "expr": "neutral",
+     "x": -1.6,
+     "scale": 1.8
+    }
+   ],
+   "props": [],
+   "fx": [],
+   "camStart": [
+    -2.66,
+    1.932,
+    8.598
+   ],
+   "camEnd": [
+    -4.206,
+    3.036,
+    13.598
+   ],
+   "lookAt": [
+    0.0,
+    1.66,
+    0
+   ],
+   "fov": 46,
+   "landFrames": [
+    1751,
+    1760
+   ],
+   "punchWords": [
+    "snake"
+   ]
+  },
+  {
+   "id": 19,
+   "a": 1760,
+   "b": 1845,
+   "set": "canyon",
+   "zone": 0,
+   "size": "medium_low",
+   "move": "push_in_low",
+   "light": "golden",
+   "chars": [
+    {
+     "outfit": "hero",
+     "expr": "neutral",
+     "x": -0.5
+    }
+   ],
+   "props": [],
+   "fx": [],
+   "camStart": [
+    1.537,
+    1.16,
+    4.968
+   ],
+   "camEnd": [
+    0.782,
+    0.81,
+    2.528
+   ],
+   "lookAt": [
+    0.0,
+    1.71,
+    0
+   ],
+   "fov": 42,
+   "landFrames": [
+    1836,
+    1845
+   ],
+   "punchWords": [
+    "bridge"
+   ]
+  },
+  {
+   "id": 20,
+   "a": 1845,
+   "b": 1942,
+   "set": "canyon",
+   "zone": 0,
+   "size": "medium",
+   "move": "orbit_slow",
+   "light": "golden",
+   "chars": [
+    {
+     "outfit": "hero",
+     "expr": "neutral",
+     "x": -0.8
+    }
+   ],
+   "props": [],
+   "fx": [],
+   "camStart": [
+    -3.994,
+    1.51,
+    4.742
+   ],
+   "camEnd": [
+    0.566,
+    1.51,
+    5.642
+   ],
+   "lookAt": [
+    0.0,
+    1.51,
+    0
+   ],
+   "fov": 40,
+   "landFrames": [
+    1933,
+    1942
+   ],
+   "punchWords": [
+    "wheels"
+   ]
+  },
+  {
+   "id": 21,
+   "a": 1942,
+   "b": 2051,
    "set": "canyon",
    "zone": 0,
    "size": "medium_low",
@@ -585,14 +880,14 @@
    "props": [],
    "fx": [],
    "camStart": [
-    -1.537,
+    1.537,
     1.16,
     4.968
    ],
    "camEnd": [
-    -0.871,
+    0.833,
     1.16,
-    2.817
+    2.694
    ],
    "lookAt": [
     0.0,
@@ -601,27 +896,27 @@
    ],
    "fov": 42,
    "landFrames": [
-    1284,
-    1293
+    2042,
+    2051
    ],
    "punchWords": [
-    "side"
+    "huge"
    ]
   },
   {
-   "id": 15,
-   "a": 1293,
-   "b": 1350,
+   "id": 22,
+   "a": 2051,
+   "b": 2128,
    "set": "canyon",
    "zone": 0,
-   "size": "medium",
+   "size": "close",
    "move": "dutch_push",
    "light": "golden",
    "chars": [
     {
      "outfit": "hero",
      "expr": "meme_shock",
-     "x": -0.8
+     "x": -0.3
     }
    ],
    "props": [],
@@ -629,27 +924,27 @@
     "burst"
    ],
    "camStart": [
-    1.832,
-    1.51,
-    5.923
+    -0.371,
+    1.46,
+    3.078
    ],
    "camEnd": [
-    1.045,
-    1.51,
-    3.378
+    -0.208,
+    1.46,
+    1.722
    ],
    "lookAt": [
     0.0,
-    1.51,
+    1.81,
     0
    ],
-   "fov": 40,
+   "fov": 34,
    "landFrames": [
-    1341,
-    1350
+    2119,
+    2128
    ],
    "punchWords": [
-    "boom"
+    "over"
    ]
   }
  ],
@@ -673,73 +968,91 @@
      "note": "stand"
     },
     {
-     "frame": 109,
+     "frame": 183,
+     "expr": "grin",
+     "mode": "stand",
+     "note": "stand"
+    },
+    {
+     "frame": 314,
      "expr": "neutral",
      "mode": "stand",
      "note": "stand"
     },
     {
-     "frame": 268,
-     "expr": "stern",
-     "mode": "stand",
-     "note": "stand"
-    },
-    {
-     "frame": 400,
+     "frame": 474,
      "expr": "neutral",
      "mode": "stand",
      "note": "stand"
     },
     {
      "frame": 583,
-     "expr": "smug",
-     "mode": "stand",
-     "note": "stand"
-    },
-    {
-     "frame": 645,
      "expr": "neutral",
      "mode": "stand",
      "note": "stand"
     },
     {
-     "frame": 687,
-     "expr": "grin",
+     "frame": 668,
+     "expr": "meme_fume",
      "mode": "stand",
      "note": "stand"
     },
     {
-     "frame": 807,
+     "frame": 851,
      "expr": "nervous",
      "mode": "stand",
      "note": "stand"
     },
     {
-     "frame": 916,
+     "frame": 1068,
      "expr": "neutral",
      "mode": "stand",
      "note": "stand"
     },
     {
-     "frame": 1013,
+     "frame": 1177,
      "expr": "neutral",
      "mode": "stand",
      "note": "stand"
     },
     {
-     "frame": 1122,
-     "expr": "stern",
-     "mode": "stand",
-     "note": "stand"
-    },
-    {
-     "frame": 1230,
+     "frame": 1445,
      "expr": "neutral",
      "mode": "stand",
      "note": "stand"
     },
     {
-     "frame": 1293,
+     "frame": 1519,
+     "expr": "neutral",
+     "mode": "stand",
+     "note": "stand"
+    },
+    {
+     "frame": 1651,
+     "expr": "neutral",
+     "mode": "stand",
+     "note": "stand"
+    },
+    {
+     "frame": 1760,
+     "expr": "neutral",
+     "mode": "stand",
+     "note": "stand"
+    },
+    {
+     "frame": 1845,
+     "expr": "neutral",
+     "mode": "stand",
+     "note": "stand"
+    },
+    {
+     "frame": 1942,
+     "expr": "neutral",
+     "mode": "stand",
+     "note": "stand"
+    },
+    {
+     "frame": 2051,
      "expr": "meme_shock",
      "mode": "stand",
      "note": "stand"
@@ -760,13 +1073,31 @@
    "grounded": true,
    "poseTransitions": [
     {
-     "frame": 268,
+     "frame": 474,
      "expr": "stern",
      "mode": "stand",
      "note": "stand"
     },
     {
-     "frame": 645,
+     "frame": 583,
+     "expr": "stern",
+     "mode": "stand",
+     "note": "point"
+    },
+    {
+     "frame": 668,
+     "expr": "furious",
+     "mode": "stand",
+     "note": "stand"
+    },
+    {
+     "frame": 1068,
+     "expr": "stern",
+     "mode": "stand",
+     "note": "stand"
+    },
+    {
+     "frame": 1177,
      "expr": "stern",
      "mode": "stand",
      "note": "stand"

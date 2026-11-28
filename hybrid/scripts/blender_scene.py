@@ -501,6 +501,12 @@ def build_focus(col, oy, gy, name):
         put(lambda g: g.cone((0, 0.02, z0 + 0.5), 0.44, 0.44, 0.07, 28, axis="y"), "iron")
         put(lambda g: g.cone((0, -0.05, z0 + 0.5), 0.39, 0.39, 0.07, 28, axis="y"), "paper")
         put(lambda g: [g.box((0.0, -0.1, z0 + 0.58), (0.03, 0.02, 0.26), ry=0.5), g.box((0.07, -0.105, z0 + 0.52), (0.03, 0.02, 0.34), ry=-1.1)], "dark")
+    elif name == "railgap":
+        def rails(g):
+            g.box((-0.64, 0, z0 + 0.07), (1.2, 0.12, 0.14)); g.box((0.64, 0, z0 + 0.07), (1.2, 0.12, 0.14))      # an 8 cm expansion gap at x = 0
+        put(rails, "steel")
+        put(lambda g: [g.box((x, 0, z0 - 0.06), (0.34, 1.6, 0.12)) for x in (-0.55, 0.55)], "wood")
+        put(lambda g: [g.cone((x, -0.0, z0 + 0.14), 0.04, 0.04, 0.03, 8) for x in (-0.3, -0.12, 0.12, 0.3)], "iron")
     elif name == "marble":
         put(lambda g: g.sphere((0, 0, z0 + 0.18), 0.18, 20, 12), "glass")
         put(lambda g: g.box((0.6, 0.4, z0 + 0.15), (0.3, 0.3, 0.3)), "orange")

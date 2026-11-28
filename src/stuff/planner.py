@@ -64,6 +64,7 @@ BREAK_BEFORE = {"and", "but", "because", "until", "while", "when", "so", "then",
 EMPH_WORDS = {"never", "only", "perfect", "impossible", "million", "billion", "every", "nobody", "everything"}
 SIZE_MOVE = {"wide_aerial": "fly_forward", "wide": "pull_back", "medium": "orbit_slow",
              "medium_low": "push_in_low", "close": "push_in", "macro": "slide"}
+KIT_MACRO_FOCUS = {"canyon": "railgap", "fortress": "map", "interior": "clock", "town": "coin", "field": "marble"}
 SIZE_CYCLE = ["medium", "close", "wide", "medium_low", "medium"]
 
 
@@ -150,11 +151,11 @@ def pick_size(text, low, tokens, i, prev_sizes):
     return cand
 
 
-def pick_characters(tokens, size, expr):
+def pick_characters(tokens, size, expr, rival_on=False):
     if size in ("wide_aerial", "macro"):
         return []
     chars = [{"role": "hero", "expression": expr, "side": "left"}]
-    if any(t in RIVAL for t in tokens):
+    if rival_on or any(t in RIVAL for t in tokens):
         chars.append({"role": "rival", "expression": "angry" if expr in ("neutral", "happy") else expr,
                       "side": "right"})
     if any(t in CROWD for t in tokens) and size in ("wide", "medium"):
@@ -192,7 +193,7 @@ def pick_emphasis(text):
 
 def build_plan(text: str, title: str | None = None) -> dict:
     beats = [c for s in split_sentences(text) for c in chunk_sentence(s)]
-    shots, kit, tod, sizes = [], "field", "day", []
+    shots, kit, tod, sizes, rival_ttl = [], "field", "day", [], 0
     n = len(beats)
     for i, t in enumerate(beats):
         low = t.lower()
@@ -200,7 +201,7 @@ def build_plan(text: str, title: str | None = None) -> dict:
         transition = "cut"
         new_kit = detect_kit(toks)
         if new_kit and new_kit != kit:
-            kit = new_kit
+            kit, rival_ttl = new_kit, 0
         new_tod = detect_tod(low)
         if new_tod and new_tod != tod:
             tod = new_tod
@@ -210,6 +211,9 @@ def build_plan(text: str, title: str | None = None) -> dict:
         focus = pick_focus(toks) if i > 0 else None      # the hook (shot 1) stays an establishing shot
         if focus:
             size = "macro"
+        rival_ttl = 3 if any(t in RIVAL for t in toks) else max(0, rival_ttl - 1)   # "he" still means the tycoon for a few beats
+        if size == "macro" and not focus and i > 0:
+            focus = KIT_MACRO_FOCUS.get(kit)                                       # a macro shot must show something
         move = SIZE_MOVE[size]
         if i >= n - 2 and n >= 4 and size in ("close", "medium", "medium_low"):
             move = "dutch_push"
@@ -218,7 +222,7 @@ def build_plan(text: str, title: str | None = None) -> dict:
         props = [p for p, words in PROPS.items() if any(w in toks for w in words)]
         shots.append({
             "id": i, "text": t, "kit": kit, "tod": tod, "shot_size": size, "camera_move": move,
-            "transition": transition, "characters": pick_characters(toks, size, expr), "props": props,
+            "transition": transition, "characters": pick_characters(toks, size, expr, rival_ttl > 0), "props": props,
             "fx": fx, "sfx": pick_sfx(toks, size, i, expr), "emphasis": pick_emphasis(t),
             **({"focus": focus} if focus else {}),
             **({"action": pick_action(toks)} if pick_action(toks) else {}),

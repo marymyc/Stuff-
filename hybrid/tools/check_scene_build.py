@@ -8,7 +8,7 @@ import bpy
 import blender_scene as bs
 
 SETS = ["field", "fortress", "canyon", "interior", "town"]
-FOCUS = ["coin", "paper", "calendar", "newspaper", "caliper", "thermometer", "moneybag", "map", "clock", "marble"]
+FOCUS = ["coin", "paper", "calendar", "newspaper", "caliper", "thermometer", "moneybag", "map", "clock", "marble", "railgap"]
 PROPS = ["cart", "crate", "barrel", "table", "lamp", "umbrella", "tree"]
 
 shots, a = [], 0

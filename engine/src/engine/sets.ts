@@ -232,6 +232,10 @@ export const buildFocus = (name: string): THREE.Group => {
       b.add(bx(0.03, 0.26, 0.02), M.dark(), RZ(0.5, 0, 0.58, -0.06));
       b.add(bx(0.03, 0.34, 0.02), M.dark(), RZ(-1.1, 0.07, 0.52, -0.065));
       break;
+    case "railgap":
+      b.add(bx(1.2, 0.14, 0.12), M.steel(), T(-0.64, 0.07, 0)); b.add(bx(1.2, 0.14, 0.12), M.steel(), T(0.64, 0.07, 0));
+      for (const x of [-0.55, 0.55]) b.add(bx(0.34, 0.12, 1.6), M.wood(), T(x, -0.06, 0));
+      break;
     case "marble":
       b.add(new THREE.SphereGeometry(0.18, 20, 14), M.glass(), T(0, 0.18, 0));
       b.add(bx(0.3, 0.3, 0.3), M.orange(), T(0.6, 0.15, 0.4));
