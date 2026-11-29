@@ -9,5 +9,5 @@ Pygments==2.21.0
 pytest==9.2.0
 scipy==1.17.1
 soundfile==0.14.0
--e git+https://github.com/marymyc/Stuff-@7aa1e458e9a88cad7d9dda7c3c5da3868c7a04a7#egg=stuff_video_factory
+-e git+https://github.com/marymyc/Stuff-@b827d7dad3df96d18c7b8d199f557642c81bde68#egg=stuff_video_factory
 typing_extensions==4.16.0
