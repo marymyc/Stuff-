@@ -1,3 +1,18 @@
+[voice] shot 1/15: 3.5s of audio in 0.0s
+[voice] shot 2/15: 3.5s of audio in 0.0s
+[voice] shot 3/15: 1.5s of audio in 0.0s
+[voice] shot 4/15: 4.2s of audio in 0.0s
+[voice] shot 5/15: 3.5s of audio in 0.0s
+[voice] shot 6/15: 2.3s of audio in 0.0s
+[voice] shot 7/15: 1.9s of audio in 0.0s
+[voice] shot 8/15: 1.2s of audio in 0.0s
+[voice] shot 9/15: 3.8s of audio in 0.0s
+[voice] shot 10/15: 3.5s of audio in 0.0s
+[voice] shot 11/15: 3.1s of audio in 0.0s
+[voice] shot 12/15: 3.5s of audio in 0.0s
+[voice] shot 13/15: 3.5s of audio in 0.0s
+[voice] shot 14/15: 1.9s of audio in 0.0s
+[voice] shot 15/15: 1.2s of audio in 0.0s
 plan: 15 shots, 1 zones ['canyon'], 1350 frames (45.0s), 107 words
 validator (advisory, tuned for the original 12-shot style):
 PLAN CHECK SUMMARY: 40/40 PASS, 0 WARN, 0 FAIL
