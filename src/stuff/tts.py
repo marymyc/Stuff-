@@ -33,6 +33,7 @@ class ChatterboxVoice:
         self.torch = torch
         device = "cuda" if torch.cuda.is_available() else "cpu"
         self.model = ChatterboxTTS.from_pretrained(device=device)
+        print(f"[voice] Chatterbox loaded on {device.upper()}" + ("" if device == "cuda" else "  <-- CPU is very slow; use a GPU runtime"), flush=True)
         self.sr = self.model.sr
         self.ex, self.cfg, self.temp = vcfg["exaggeration"], vcfg["cfg_weight"], vcfg["temperature"]
         ref = vcfg.get("reference_wav")
@@ -79,12 +80,15 @@ def synthesize_plan(plan, workdir, cfg, force=False) -> dict:
             return m
     voice = get_voice(vcfg)
     shots = []
+    import time as _t
     for s in plan["shots"]:
+        _t0 = _t.time()
         x = voice.synth(s["text"], vcfg["seed"])
         if vcfg["backend"] != "silent":
             x = trim_silence(x, voice.sr)
         p = vdir / f"shot_{s['id']:03d}.wav"
         sf.write(p, x, voice.sr)
+        print(f"[voice] shot {s['id'] + 1}/{len(plan['shots'])}: {len(x) / voice.sr:.1f}s of audio in {_t.time() - _t0:.1f}s", flush=True)
         shots.append({"id": s["id"], "text": s["text"], "wav": str(p), "sr": int(voice.sr),
                       "duration": round(len(x) / voice.sr, 3)})
     m = {"fingerprint": fp, "backend": vcfg["backend"], "seed": vcfg["seed"],

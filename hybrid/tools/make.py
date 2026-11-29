@@ -32,6 +32,8 @@ if __name__ == "__main__":
     if not a.skip_cards:
         run(["node", "scripts/export-cards.mjs", "--entry", "src/scene/cards.ts", "--story", "src/scene/story.ts", "--out", "out/cards"])
     if not a.skip_render:
+        gpu = subprocess.run(["nvidia-smi", "-L"], capture_output=True, text=True)
+        print("[render] GPU:", gpu.stdout.strip() if gpu.returncode == 0 else "NONE -> Cycles would run on CPU: far too slow (hours per few seconds of video)", flush=True)
         cmd = [a.blender, "-b", "-noaudio", "-P", "scripts/blender_render.py", "--", "--plan", "public/plan.json", "--cards", "out/cards", "--out", "out/blender_frames",
                "--engine", a.engine, "--samples", str(a.samples), "--scale", str(a.scale), "--format", a.format]
         if a.frames:
