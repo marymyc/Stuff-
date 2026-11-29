@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "errors": [],
+ "frames": 2128,
+ "shots": 22,
+ "cards": 112,
+ "placements": 470,
+ "camHeightMin": 0.81,
+ "fov": [
+  30,
+  52
+ ]
+}

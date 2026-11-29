@@ -15,7 +15,7 @@ pytest==9.2.0
 requests==2.34.2
 scipy==1.17.1
 soundfile==0.14.0
--e git+https://github.com/marymyc/Stuff-@22fb538ee60514cb7509ca311580344911a4d93a#egg=stuff_video_factory
+-e git+https://github.com/marymyc/Stuff-@7aa1e458e9a88cad7d9dda7c3c5da3868c7a04a7#egg=stuff_video_factory
 typing_extensions==4.16.0
 urllib3==2.8.0
 zstandard==0.25.0
